@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Museum Gift Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Font (serif for a “museum” feel) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /*—– Global ————————————————————*/
+    body{
+      font-family: 'Playfair Display', serif;
+      color:#2d2d2d;
+      line-height:1.5;
+      background:#f8f6f2;
+    }
+    a{ text-decoration:none; }
+
+    /*—– Navbar ————————————————————*/
+    .navbar-brand{
+      letter-spacing:1px;
+      font-weight:700;
+    }
+
+    /*—– Hero ————————————————————*/
+    #hero{
+      background:url('img/hero.jpg') center/cover no-repeat;
+      position:relative;
+      min-height:70vh;
+      color:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+    #hero::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,.5);
+    }
+    #hero .hero-content{
+      position:relative;
+      z-index:1;
+      max-width:720px;
+    }
+
+    /*—– Product Cards ————————————————————*/
+    .card{
+      border:none;
+      transition:transform .3s;
+      background:#fff;
+    }
+    .card:hover{
+      transform:translateY(-6px);
+    }
+    .price-tag{
+      color:#a0592e;
+      font-size:1.1rem;
+      font-weight:600;
+    }
+
+    /*—– Carousel Caption ————————————————————*/
+    .carousel-caption{
+      background:rgba(0,0,0,.55);
+      border-radius:.35rem;
+      padding:.75rem 1rem;
+    }
+
+    /*—– Footer ————————————————————*/
+    footer{
+      background:#1f1f1f;
+      color:#f1f1f1;
+      padding:2rem 0 1rem;
+    }
+
+    /*—– Mobile tweaks (≤450px) ————————————————————*/
+    @media (max-width:450px){
+      #hero{ min-height:55vh; }
+      #hero h1{ font-size:1.8rem; }
+      .navbar-brand{ font-size:1.1rem; }
+      .card img{ height:200px; object-fit:cover; }
+      .carousel-caption{ font-size:.8rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- =============== Navbar =============== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+  <div class="container">
+    <a class="navbar-brand" href="#">Museum Gift Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navMenu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#exclusives">Exclusives</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- =============== Hero ================= -->
+<section id="hero">
+  <div class="hero-content" data-aos="zoom-in">
+      <h1 class="display-5 fw-bold">Bring Art Home</h1>
+      <p class="lead mb-4">Curated gifts inspired by masterpieces from our collection.</p>
+      <a href="#products" class="btn btn-lg btn-light">Explore Now</a>
+  </div>
+</section>
+
+<!-- =============== Products ============ -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4" data-aos="fade-up">Featured Pieces</h2>
+
+    <div class="row g-4">
+      <!-- Product 1 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card h-100">
+          <img src="img/product1.jpg" class="card-img-top" alt="Product 1">
+          <div class="card-body">
+            <h5 class="card-title">Monet Water-Lilies Scarf</h5>
+            <p class="card-text small">Silk scarf printed with Claude Monet’s iconic palette.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <span class="price-tag">$45</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100">
+          <img src="img/product2.jpg" class="card-img-top" alt="Product 2">
+          <div class="card-body">
+            <h5 class="card-title">Greek Column Bookends</h5>
+            <p class="card-text small">Marble-finish resin, perfect for your library.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <span class="price-tag">$60</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card h-100">
+          <img src="img/product3.jpg" class="card-img-top" alt="Product 3">
+          <div class="card-body">
+            <h5 class="card-title">Hieroglyphic Tote Bag</h5>
+            <p class="card-text small">Organic cotton, inspired by ancient Egypt.</p>
+          </div>
+          <div class="card-footer bg-transparent border-0">
+            <span class="price-tag">$22</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============== Carousel – Exclusives ============ -->
+<section id="exclusives" class="bg-dark py-5">
+  <div class="container">
+    <h2 class="text-center text-light mb-4" data-aos="fade-up">Limited Editions</h2>
+
+    <div id="exclusiveCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="fade-up">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <img src="img/exclusive1.jpg" class="d-block w-100" alt="Exclusive 1">
+          <div class="carousel-caption">
+            <h5>Van Gogh Starry Night Puzzle</h5>
+            <p>1000 pieces • Only 500 sets made</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="img/exclusive2.jpg" class="d-block w-100" alt="Exclusive 2">
+          <div class="carousel-caption">
+            <h5>Pharaoh’s Mask Replica</h5>
+            <p>Gold-leaf coated, numbered certificate</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="img/exclusive3.jpg" class="d-block w-100" alt="Exclusive 3">
+          <div class="carousel-caption">
+            <h5>Bronze Age Jewelry Set</h5>
+            <p>Hand-cast in our studio</p>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#exclusiveCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#exclusiveCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- =============== About ================= -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center gx-5">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="img/about.jpg" alt="About the Shop" class="img-fluid rounded-3 shadow-sm">
+      </div>
+      <div class="col-md-6 mt-4 mt-md-0" data-aos="fade-left">
+        <h2>More Than A Store</h2>
+        <p>Purchases directly support the conservation of our world-class collection,
+           educational programs, and future exhibitions. Each item is chosen to reflect
+           the artistry and history housed within our museum’s walls.</p>
+        <a href="#" class="btn btn-outline-dark">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =============== Footer =============== -->
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-1">&copy; <span id="year"></span> Museum Gift Shop. All rights reserved.</p>
+    <small>123 Museum Avenue, Art City • +1 (555) 123-4567</small>
+  </div>
+</footer>
+
+<!-- ================== Scripts =================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 900,
+    once: true
+  });
+
+  // Dynamic year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
